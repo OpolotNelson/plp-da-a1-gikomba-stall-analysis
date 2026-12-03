@@ -13,7 +13,7 @@ This project analyses 14 days of sales and inventory data for Wanjiku's market s
 
 Open the notebook in Google Colab using the link below:
 
-[Open Notebook in Google Colab](https://colab.research.google.com/github/YOUR-GITHUB-USERNAME/plp-da-a1-gikomba-stall-analysis/blob/main/stall_analysis.ipynb)
+[Open Notebook in Google Colab](https://colab.research.google.com/github/OpolotNelson/plp-da-a1-gikomba-stall-analysis/blob/main/stall_analysis.ipynb)
 
 ## Top Three Findings
 
